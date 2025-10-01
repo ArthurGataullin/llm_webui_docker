@@ -1,0 +1,27 @@
+
+---
+
+### Создание `.gitignore`
+```bash
+cat > .gitignore << 'EOF'
+# macOS
+.DS_Store
+
+# Node / npm / yarn
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+
+# Docker
+*.pid
+*.log
+docker-compose.override.yml
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+EOF
